@@ -1,0 +1,10 @@
+node_modules/
+out/
+public/fonts/
+public/archive/
+audio/samples/
+audio/vo/
+audio/*.wav
+public/audio/
+archive_src/
+__pycache__/
